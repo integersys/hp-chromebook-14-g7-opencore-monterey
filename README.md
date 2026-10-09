@@ -1,2 +1,1 @@
-\# hp-chromebook-14-g7-opencore-ventura
-
+# hp-chromebook-14-g7-opencore-ventura
