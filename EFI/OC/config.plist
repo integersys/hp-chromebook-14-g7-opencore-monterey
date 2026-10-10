@@ -206,11 +206,11 @@
 		<dict>
 			<key>Cpuid1Data</key>
 			<data>
-			VQYKAAAAAAAAAAAAAAAAAA==
+			AAAAAAAAAAAAAAAAAAAAAA==
 			</data>
 			<key>Cpuid1Mask</key>
 			<data>
-			/////wAAAAAAAAAAAAAAAA==
+			AAAAAAAAAAAAAAAAAAAAAA==
 			</data>
 			<key>DummyPowerManagement</key>
 			<true/>
@@ -229,14 +229,14 @@
 				<key>Base</key>
 				<string></string>
 				<key>Comment</key>
-				<string>DRAWMAN Monterey test - Comet 0xA5 XCPM routes to unsupported model</string>
+				<string>DRAWMAN N5100 native CPUID Westmere CPU-family branch (Monterey 21.6.0)</string>
 				<key>Count</key>
 				<integer>1</integer>
 				<key>Enabled</key>
 				<true/>
 				<key>Find</key>
 				<data>
-				rfz//1j8//9J/P//Sfz//0n8//9J/P//Sfz//33+//8=
+				iv3//4r9//+K/f//iv3//2D9//9L/f//iv3//4r9//8=
 				</data>
 				<key>Identifier</key>
 				<string>kernel</string>
@@ -251,7 +251,7 @@
 				<string>21.6.0</string>
 				<key>Replace</key>
 				<data>
-				rfz//1j8//9J/P//Sfz//0n8//9J/P//Sfz//0n8//8=
+				iv3//4r9//9S/f//iv3//2D9//9L/f//iv3//4r9//8=
 				</data>
 				<key>ReplaceMask</key>
 				<data>
