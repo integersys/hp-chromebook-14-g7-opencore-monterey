@@ -135,7 +135,7 @@
 				<key>Comment</key>
 				<string>Basic VESA display mode, no GPU acceleration</string>
 				<key>Enabled</key>
-				<true/>
+				<false/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/WhateverGreen</string>
 				<key>MaxKernel</key>
