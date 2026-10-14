@@ -263,15 +263,16 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>Base</key>
-				<string>_gIOKitDebug</string>
+				<string></string>
 				<key>Comment</key>
-				<string>E3 - set XNU gIOKitDebug=0x15 for per-service IOKit start tracing</string>
+				<string>SOL1 C0 panic marker</string>
 				<key>Count</key>
 				<integer>1</integer>
 				<key>Enabled</key>
 				<true/>
 				<key>Find</key>
 				<data>
+				Y29yZWFuYWx5dGljc19zaGltLmNwcAA=
 				</data>
 				<key>Identifier</key>
 				<string>kernel</string>
@@ -286,7 +287,43 @@
 				<string>21.6.0</string>
 				<key>Replace</key>
 				<data>
-				FQAAAAAAAAA=
+				U09MIEMwIFBPU1QgUkVHSVNURVIAAAA=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string>__ZN16CoreAnalyticsHub5startEP9IOService</string>
+				<key>Comment</key>
+				<string>SOL1 C0 post-register intentional panic</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				sAFIiw29SQAASIsJSDtN4A==
+				</data>
+				<key>Identifier</key>
+				<string>com.apple.iokit.CoreAnalyticsFamily</string>
+				<key>Limit</key>
+				<integer>898</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>21.6.0</string>
+				<key>MinKernel</key>
+				<string>21.6.0</string>
+				<key>Replace</key>
+				<data>
+				SI09sn3w/jHA6F/T4/6QkA==
 				</data>
 				<key>ReplaceMask</key>
 				<data>
@@ -485,7 +522,7 @@
 			<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
 			<dict>
 				<key>boot-args</key>
-				<string>-v keepsyms=1 debug=0x100 -igfxvesa kextlog=0xffffffff nvram_paniclog=1</string>
+				<string>-v keepsyms=1 debug=0x100 -igfxvesa io=0x24 nvram_paniclog=1</string>
 				<key>csr-active-config</key>
 				<data>
 				AAAAAA==
