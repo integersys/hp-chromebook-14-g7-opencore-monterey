@@ -259,78 +259,6 @@
 				<key>Skip</key>
 				<integer>0</integer>
 			</dict>
-			<dict>
-				<key>Arch</key>
-				<string>x86_64</string>
-				<key>Base</key>
-				<string></string>
-				<key>Comment</key>
-				<string>NOV-C0-001 unique C0 panic message storage</string>
-				<key>Count</key>
-				<integer>1</integer>
-				<key>Enabled</key>
-				<true/>
-				<key>Find</key>
-				<data>
-				Y29yZWFuYWx5dGljc19zaGltLmNwcAA=
-				</data>
-				<key>Identifier</key>
-				<string>kernel</string>
-				<key>Limit</key>
-				<integer>0</integer>
-				<key>Mask</key>
-				<data>
-				</data>
-				<key>MaxKernel</key>
-				<string>21.6.0</string>
-				<key>MinKernel</key>
-				<string>21.6.0</string>
-				<key>Replace</key>
-				<data>
-				Tk9WLUMwLTAwMSBQT1NUIFJFRwAAAAA=
-				</data>
-				<key>ReplaceMask</key>
-				<data>
-				</data>
-				<key>Skip</key>
-				<integer>0</integer>
-			</dict>
-			<dict>
-				<key>Arch</key>
-				<string>x86_64</string>
-				<key>Base</key>
-				<string>__ZN16CoreAnalyticsHub5startEP9IOService</string>
-				<key>Comment</key>
-				<string>NOV-C0-001 post-register intentional panic</string>
-				<key>Count</key>
-				<integer>1</integer>
-				<key>Enabled</key>
-				<true/>
-				<key>Find</key>
-				<data>
-				sAFIiw29SQAASIsJSDtN4A==
-				</data>
-				<key>Identifier</key>
-				<string>com.apple.iokit.CoreAnalyticsFamily</string>
-				<key>Limit</key>
-				<integer>898</integer>
-				<key>Mask</key>
-				<data>
-				</data>
-				<key>MaxKernel</key>
-				<string>21.6.0</string>
-				<key>MinKernel</key>
-				<string>21.6.0</string>
-				<key>Replace</key>
-				<data>
-				SI09sn3w/jHA6F/T4/6QkA==
-				</data>
-				<key>ReplaceMask</key>
-				<data>
-				</data>
-				<key>Skip</key>
-				<integer>0</integer>
-			</dict>
 		</array>
 		<key>Quirks</key>
 		<dict>
@@ -522,7 +450,7 @@
 			<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
 			<dict>
 				<key>boot-args</key>
-				<string>-v keepsyms=1 debug=0x100 -igfxvesa nvram_paniclog=1</string>
+				<string>-v keepsyms=1 debug=0x8104 -igfxvesa nvram_paniclog=1 cpus=1</string>
 				<key>csr-active-config</key>
 				<data>
 				AAAAAA==
