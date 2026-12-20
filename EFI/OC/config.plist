@@ -259,6 +259,114 @@
 				<key>Skip</key>
 				<integer>0</integer>
 			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string>__ZN9IOService15probeCandidatesEP12OSOrderedSet</string>
+				<key>Comment</key>
+				<string>EXP-D1 visible candidate start (printf)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				SI09g5QcAEiJ3kyJ+onBMcDoEgAMAESLZbA=
+				</data>
+				<key>Identifier</key>
+				<string>kernel</string>
+				<key>Limit</key>
+				<integer>3442</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>21.6.0</string>
+				<key>MinKernel</key>
+				<string>21.6.0</string>
+				<key>Replace</key>
+				<data>
+				SI09g5QcAEiJ3kyJ+onBMcDoktiH/0SLZbA=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string>__ZN9IOService14startCandidateEPS_</string>
+				<key>Comment</key>
+				<string>EXP-D1 report every returned virtual start</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				TSn9dj9Jgf0BZc0dcjY=
+				</data>
+				<key>Identifier</key>
+				<string>kernel</string>
+				<key>Limit</key>
+				<integer>307</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>21.6.0</string>
+				<key>MinKernel</key>
+				<string>21.6.0</string>
+				<key>Replace</key>
+				<data>
+				TSn9kJBJgf0BZc0dkJA=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string>__ZN9IOService14startCandidateEPS_</string>
+				<key>Comment</key>
+				<string>EXP-D1 visible returned virtual start (printf)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				SI099pAcADHA6Lee/v9Mi33A
+				</data>
+				<key>Identifier</key>
+				<string>kernel</string>
+				<key>Limit</key>
+				<integer>365</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>21.6.0</string>
+				<key>MinKernel</key>
+				<string>21.6.0</string>
+				<key>Replace</key>
+				<data>
+				SI099pAcADHA6JfSh/9Mi33A
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
 		</array>
 		<key>Quirks</key>
 		<dict>
@@ -450,7 +558,7 @@
 			<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
 			<dict>
 				<key>boot-args</key>
-				<string>-v keepsyms=1 debug=0x8104 -igfxvesa nvram_paniclog=1 cpus=1</string>
+				<string>-v keepsyms=1 debug=0x8104 -igfxvesa nvram_paniclog=1 cpus=1 io=0x4</string>
 				<key>csr-active-config</key>
 				<data>
 				AAAAAA==
