@@ -48,8 +48,8 @@
 			<string>fish.goldfish64.EmeraldSDHC</string>
 			<key>IOClass</key>
 			<string>EmeraldSDHC</string>
-			<key>IOPCIClassMatch</key>
-			<string>0x08050000 0x08050100</string>
+			<key>IOPCIMatch</key>
+			<string>0x4dc48086</string>
 			<key>IOProbeScore</key>
 			<integer>1000</integer>
 			<key>IOProviderClass</key>

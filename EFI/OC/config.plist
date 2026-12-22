@@ -296,7 +296,7 @@
 				<key>Comment</key>
 				<string>Jasper Lake eMMC 8086:4DC4 - test at stage 2</string>
 				<key>Enabled</key>
-				<false/>
+				<true/>
 				<key>ExecutablePath</key>
 				<string>Contents/MacOS/EmeraldSDHC</string>
 				<key>MaxKernel</key>
@@ -919,7 +919,7 @@
 			<key>7C436110-AB2A-4BBB-A880-FE41995C9F82</key>
 			<dict>
 				<key>boot-args</key>
-				<string>-v keepsyms=1 debug=0x8104 -igfxvesa nvram_paniclog=1 cpus=1 io=0x24</string>
+				<string>-v keepsyms=1 debug=0x8104 -igfxvesa nvram_paniclog=1 cpus=1 io=0x24 -emsdhcdbg</string>
 				<key>csr-active-config</key>
 				<data>
 				AAAAAA==
