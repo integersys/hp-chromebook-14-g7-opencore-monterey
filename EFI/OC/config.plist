@@ -5,7 +5,16 @@
 	<key>ACPI</key>
 	<dict>
 		<key>Add</key>
-		<array/>
+		<array>
+			<dict>
+				<key>Comment</key>
+				<string>EXP-D3 legacy Processor objects for ACPI0007-only firmware</string>
+				<key>Enabled</key>
+				<true/>
+				<key>Path</key>
+				<string>SSDT-DRAWMAN-CPUS.aml</string>
+			</dict>
+		</array>
 		<key>Delete</key>
 		<array/>
 		<key>Patch</key>
@@ -468,6 +477,80 @@
 				<key>Replace</key>
 				<data>
 				SI09apY7ADHA6Fo7qf/otQYJAA==
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string></string>
+				<key>Comment</key>
+				<string>EXP-D3 visible boot thread at CPU count gate</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				9gVexpcAAXQegz0JkJsABHIVSI09N4qLAEiNNVWLiwAx
+				wOhOh4IA
+				</data>
+				<key>Identifier</key>
+				<string>kernel</string>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>21.6.0</string>
+				<key>MinKernel</key>
+				<string>21.6.0</string>
+				<key>Replace</key>
+				<data>
+				9gVexpcAAZCQgz0JkJsABJCQSI09N4qLAEiNNVWLiwAx
+				wOjOX/7/
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string></string>
+				<key>Comment</key>
+				<string>EXP-D3 visible ACPI phase failure name</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				SInGMcDoSed2/0iNPf/eBQA=
+				</data>
+				<key>Identifier</key>
+				<string>com.apple.driver.AppleACPIPlatform</string>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>21.6.0</string>
+				<key>MinKernel</key>
+				<string>21.6.0</string>
+				<key>Replace</key>
+				<data>
+				SInGMcDoyb/y/kiNPf/eBQA=
 				</data>
 				<key>ReplaceMask</key>
 				<data>
