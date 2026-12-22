@@ -14,6 +14,14 @@
 				<key>Path</key>
 				<string>SSDT-DRAWMAN-CPUS.aml</string>
 			</dict>
+			<dict>
+				<key>Comment</key>
+				<string>EXP-D4 inert device named EC required by IOUSBHostFamily and AppleBusPowerController</string>
+				<key>Enabled</key>
+				<true/>
+				<key>Path</key>
+				<string>SSDT-DRAWMAN-EC.aml</string>
+			</dict>
 		</array>
 		<key>Delete</key>
 		<array/>
@@ -551,6 +559,78 @@
 				<key>Replace</key>
 				<data>
 				SInGMcDoyb/y/kiNPf/eBQA=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string></string>
+				<key>Comment</key>
+				<string>EXP-D4 visible result of boot-thread IORTC wait</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				6B5XAQBJicdIiwNIid//UChNhf90CUmLB0yJ//9QKA==
+				</data>
+				<key>Identifier</key>
+				<string>kernel</string>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>21.6.0</string>
+				<key>MinKernel</key>
+				<string>21.6.0</string>
+				<key>Replace</key>
+				<data>
+				6B5XAQBIicJIjT1arBgASI01oi0eADHA6PYbif9mkA==
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string></string>
+				<key>Comment</key>
+				<string>EXP-D4 visible result of boot-thread IONVRAM wait</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				6OZWAQBJicZIiwNIid//UChNhfZ0CUmLBkyJ9/9QKA==
+				</data>
+				<key>Identifier</key>
+				<string>kernel</string>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>MaxKernel</key>
+				<string>21.6.0</string>
+				<key>MinKernel</key>
+				<string>21.6.0</string>
+				<key>Replace</key>
+				<data>
+				6OZWAQBIicJIjT0irBgASI01tkIeADHA6L4bif9mkA==
 				</data>
 				<key>ReplaceMask</key>
 				<data>
