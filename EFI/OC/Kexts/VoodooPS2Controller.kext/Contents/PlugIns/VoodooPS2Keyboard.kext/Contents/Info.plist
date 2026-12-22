@@ -290,6 +290,13 @@
 						<string>;Items must be strings in the form of scanfrom=scanto (in hex)</string>
 						<string>e027=0;disable discrete fnkeys toggle</string>
 						<string>e028=0;disable discrete trackpad toggle</string>
+						<string>e06a=e010</string>
+						<string>e069=e019</string>
+						<string>e067=e022</string>
+						<string>e011=57</string>
+						<string>e012=e00a</string>
+						<string>e014=e005</string>
+						<string>e015=e006</string>
 					</array>
 					<key>HIDF12EjectDelay</key>
 					<integer>250</integer>
